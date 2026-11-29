@@ -4,7 +4,7 @@
 
 Each project is built end to end in Snowflake, versioned here, and documented with the design decisions and trade-offs behind it.
 
-> **Author:** Patrick Okare, Data Engineer (9+ years: enterprise SaaS, financial services, healthcare)
+> **Author:** Patrick Okare, Data Engineer (10+ years: enterprise SaaS, financial services, healthcare)
 > **Contact:** [LinkedIn](https://www.linkedin.com/in/patrickokare) · patrickbabawale@gmail.com
 
 ---
