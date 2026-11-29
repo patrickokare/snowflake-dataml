@@ -1,0 +1,5 @@
+-- 03 · Storage integration, file format, external stage
+-- TODO: CREATE STORAGE INTEGRATION ...;
+-- TODO: CREATE FILE FORMAT ...;
+-- TODO: CREATE STAGE BTC.BTC_SCHEMA.BTC_STAGE ...;
+-- LIST @BTC.BTC_SCHEMA.BTC_STAGE;

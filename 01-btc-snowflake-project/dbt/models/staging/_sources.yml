@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: btc_raw
+    database: BTC
+    schema: BTC_SCHEMA
+    tables:
+      - name: raw_transactions
+        # freshness and loaded_at_field added once RAW is loaded

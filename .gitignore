@@ -1,0 +1,15 @@
+# dbt
+target/
+dbt_packages/
+logs/
+profiles.yml
+# Python
+__pycache__/
+*.pyc
+.venv/
+# Secrets and local
+.env
+*.pem
+*.p8
+.DS_Store
+.vscode/

@@ -1,0 +1,3 @@
+-- 04 · RAW table (VARIANT) and load
+-- TODO: CREATE TABLE BTC.BTC_SCHEMA.RAW_TRANSACTIONS (...);
+-- TODO: COPY INTO ... FROM @BTC.BTC_SCHEMA.BTC_STAGE/transactions/ ...;

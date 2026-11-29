@@ -1,0 +1,40 @@
+name: dbt-ci
+
+on:
+  pull_request:
+    paths:
+      - "01-btc-snowflake-project/dbt/**"
+      - ".github/workflows/dbt-ci.yml"
+
+jobs:
+  parse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install dbt-snowflake
+      - name: dbt deps and parse
+        working-directory: 01-btc-snowflake-project/dbt
+        env:
+          DBT_PROFILES_DIR: .
+        run: |
+          cat > profiles.yml <<'YML'
+          btc:
+            target: ci
+            outputs:
+              ci:
+                type: snowflake
+                account: placeholder
+                user: placeholder
+                password: placeholder
+                role: placeholder
+                database: BTC
+                warehouse: BTC_WH
+                schema: STAGING
+                threads: 1
+          YML
+          dbt deps
+          dbt parse
