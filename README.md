@@ -2,9 +2,9 @@
 
 **Production-style data platforms on Snowflake and dbt: external-stage ingestion, semi-structured data, incremental models, orchestration and data quality you can verify.**
 
-Each project is built end to end in Snowflake, versioned here, and documented with the design decisions and trade-offs behind it.
+Each data project is built end to end in Snowflake, versioned here, and documented with the design decisions and trade-offs behind it.
 
-> **Author:** Patrick Okare, Data Engineer (10+ years: enterprise SaaS, financial services, healthcare)
+> **Author:** Patrick Okare, Data Engineer 
 > **Contact:** [LinkedIn](https://www.linkedin.com/in/patrickokare) · patrickbabawale@gmail.com
 
 ---
